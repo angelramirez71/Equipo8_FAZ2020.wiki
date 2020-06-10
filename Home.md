@@ -1,14 +1,10 @@
-**TITULO DEL PROYECTO**
+# **TITULO DEL PROYECTO**
 
-**RESUMEN**
-
-
-
-...
+## **RESUMEN**
+<p> . </p>
 
 
-
-**AUTORES**
+## **AUTORES**
 1. 
 2. 
 3. 
