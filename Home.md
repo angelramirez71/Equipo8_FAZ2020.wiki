@@ -1,6 +1,6 @@
-TITULO DEL PROYECTO
+**TITULO DEL PROYECTO**
 
-RESUMEN
+**RESUMEN**
 
 
 
@@ -8,9 +8,10 @@ RESUMEN
 
 
 
-AUTORES
+**AUTORES**
+1. 
+2. 
+3. 
+4. 
 
--1
--2
--3
--4
+
