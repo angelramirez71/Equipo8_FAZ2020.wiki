@@ -1,10 +1,10 @@
 # **HIDROCULTUM**
 
-## **RESUMEN**
+## **Resumen**
 <p> . </p>
 
 
-## **AUTORES**
+## **Autores**
 1. 
 2. 
 3. 
