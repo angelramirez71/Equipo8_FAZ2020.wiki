@@ -1,7 +1,7 @@
 # **HIDROCULTUM**
 
 ## **Resumen**
-Hidrocultum, es una aplicación móvil la cual le permite al usuario controlar su cultivo hidropónico a una distancia moderada por vía Wi-fi. 
+Hidrocultum, es una aplicación móvil la cual le permite al usuario controlar un cultivo hidropónico a distancia moderada por vía Wi-fi. 
 
 
 ## **Autores**
