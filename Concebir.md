@@ -9,3 +9,5 @@ También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al us
 ## **MISION**
 Desarrollar una aplicación móvilquebrinde conocimientos sobre cuidados de un cultivo hidropónico y que permita controlar uno a distancia moderada vía Wi-Fi.
 
+## **INTERESADOS**
+Los interesados del proyecto son: Personas que tienen cultivos hidropónicos pequeños, la institución educativa Francisco Antonio Zea, el politécnico Jaime Isaza Cadavid
