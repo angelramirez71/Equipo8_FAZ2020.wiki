@@ -11,3 +11,6 @@ Desarrollar una aplicación móvilquebrinde conocimientos sobre cuidados de un c
 
 ## **INTERESADOS**
 Los interesados del proyecto son: Personas que tienen cultivos hidropónicos pequeños, la institución educativa Francisco Antonio Zea, el politécnico Jaime Isaza Cadavid
+
+## **VISIÓN**
+Desarrollaremos una aplicación móvil enfocada en el control de cultivos hidroponicos pequeños, dirigida a los usuarios que cuentan estos cultivos y desean controlarlo desde su celular, ahorrándose el trabajo de hacerlo manualmente. 
