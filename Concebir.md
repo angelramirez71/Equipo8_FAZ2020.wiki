@@ -4,15 +4,14 @@ La aplicación tendrá una pantalla sobre cuidados para un cultivo hidropónico,
 También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al usuario se le dará una lista en la cuál se le indican que plantas se pueden plantar en un cultivo hidropónico.
 
 ## **DESCRIPCIÓN DEL PROBLEMA**
-En el departamento de Antioquia, en la ciudad de Medellín, se presenta una forma de cultivo totalmente innovadora, los “cultivos hidropónicos”. Los usuarios que emplean este método de cultivo no cuentan con un software el cual les permita controlar un cultivo hidropónico a una distancia moderada, por lo cual recurren a trabajar en sus cultivos de una forma manual y esto les genera un mayor gasto de tiempo y dedicaci
-
+En el departamento de Antioquia, en la ciudad de Medellín, se presenta una forma de cultivo totalmente innovadora, los “cultivos hidropónicos”. Los usuarios que emplean este método no pueden controlar su cultivo a distancia moderada.
 
 ## **DIAGRAMA DE ESPINA DE PESCADO**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/diagpng.png)
 
 
 ## **VISIÓN**
-
+Implementar nuestra aplicación en las tiendas oficiales de App Store y Google Play e incrementar el rango de conexión entre el cultivo y el dispositivo.  
 
 
 ## **INTERESADOS**
