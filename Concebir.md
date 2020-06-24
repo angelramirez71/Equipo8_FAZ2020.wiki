@@ -7,7 +7,7 @@ También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al us
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/diagpng.png)
 
 ## **MISION**
-Desarrollar una aplicación móvilquebrinde conocimientos sobre cuidados de un cultivo hidropónico y que permita controlar uno a distancia moderada vía Wi-Fi.
+Desarrollar una aplicación móvil que brinde conocimientos sobre cuidados de un cultivo hidropónico y que permita controlar uno a distancia moderada vía Wi-Fi.
 
 ## **VISIÓN**
 Desarrollaremos una aplicación móvil enfocada en el control de cultivos hidroponicos pequeños, dirigida a los usuarios que cuentan estos cultivos y desean controlarlo desde su celular, ahorrándose el trabajo de hacerlo manualmente. 
