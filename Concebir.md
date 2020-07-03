@@ -7,7 +7,7 @@ También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al us
 En el departamento de Antioquia, en la ciudad de Medellín, se presenta una forma de cultivo totalmente innovadora, los “cultivos hidropónicos”. Los usuarios que emplean este método no pueden controlar su cultivo a distancia moderada.
 
 ## **DIAGRAMA DE ESPINA DE PESCADO**
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/pescadopng.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/pescado.png)
 
 
 ## **VISIÓN**
