@@ -11,9 +11,9 @@ En el departamento de Antioquia, en la ciudad de Medellín, se presenta una form
 
 
 ## **VISIÓN**
-Implementar nuestra aplicación en las tiendas oficiales de App Store y Google Play e incrementar el rango de conexión entre el cultivo y el dispositivo.  
+ 
 
 
 ## **INTERESADOS**
-Los interesados del proyecto son: Personas que tienen cultivos hidropónicos pequeños, la institución educativa Francisco Antonio Zea, el politécnico Jaime Isaza Cadavid
+
 
