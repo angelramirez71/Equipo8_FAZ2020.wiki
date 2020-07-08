@@ -11,8 +11,8 @@ La aplicación tendrá una pantalla sobre cuidados para un cultivo hidropónico,
 También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al usuario se le dará una lista en la cuál se le indican que plantas se pueden plantar en un cultivo hidropónico.
 
 ## **VISIÓN**
- 
 
+Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo trabajando manualmente en sus cultivos, nuestra aplicación móvil Hydrocultum les permite controlar los cultivos a una distancia moderada via wi-fi, lo cual les ahorra tiempo y trabajo.
 
 ## **INTERESADOS**
 
