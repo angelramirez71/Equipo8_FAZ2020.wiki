@@ -25,10 +25,7 @@ Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo
 
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/6.png)
 
-## **ALCANCE**
-
-La aplicación tendrá una pantalla sobre cuidados para un cultivo hidropónico, dónde se le darán al usuario ciertas pautas o ciertas indicaciones para cuidar su cultivo hidropónico, una pantalla llamada “Interactúa con tu cultivo”, mediante la cuál el podrá visualizar aspectos como la humedad y podrá detener o permitir el paso del agua.
-También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al usuario se le dará una lista en la cuál se le indican que plantas se pueden plantar en un cultivo hidropónico.
+## **VALIDACIÓN CON 5 USUARIOS**
 
 
 
