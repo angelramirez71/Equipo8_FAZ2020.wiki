@@ -14,9 +14,18 @@ También tendrá una pantalla llamada “Plantas a cultivar” en la cuál al us
 
 Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo trabajando manualmente en sus cultivos, nuestra aplicación móvil Hydrocultum les permite controlar los cultivos a una distancia moderada via wi-fi, lo cual les ahorra tiempo y trabajo.
 
-
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/vision.png)
 
 ## **INTERESADOS**
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/1.png)
+
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/2.png)
+
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/3.png)
+
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/4.png)
+
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/5.png)
 
 
 
