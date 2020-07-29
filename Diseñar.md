@@ -23,6 +23,7 @@ https://marvelapp.com/project/4764296/screen/66964045
 
 ### Criterio de aceptación
 * Se deberá ingresar el tipo de planta que desea cultivar.
+* El sistema guardara la opción de la planta a cultivar 
 * Visualizar indicaciones de como plantarla.
 * Visualizar la lista de plantas.
 
