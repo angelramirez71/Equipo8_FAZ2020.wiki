@@ -48,7 +48,7 @@ https://marvelapp.com/project/4764296
 
 ## **CRITERIOS DE ACEPTACIÓN**
 
-### **Primera historia: **
+### **Primera historia:**
 * El usuario deberá ingresar una contraseña de mínimo 8 caracteres y máximo 16 caracteres.
 * El usuario deberá ingresar su nombre de usuario.
 * El usuario deberá ingresar también su correo electrónico 
