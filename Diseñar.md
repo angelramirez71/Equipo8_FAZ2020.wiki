@@ -3,10 +3,6 @@
 
 https://marvelapp.com/project/4764296/screen/66964045
 
-## **VALIDACIÓN CON 5 USUARIOS**
-
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/validaciones.jpeg)
-
 ## DESCRIPCIÓN DE LOS INTERESADOS
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/1.png)
 
