@@ -31,7 +31,7 @@ Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo
 
 ## **VALIDACIÓN CON 5 USUARIOS**
 
-
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/validaciones.jpeg)
 
 
 
