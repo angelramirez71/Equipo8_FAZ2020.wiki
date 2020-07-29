@@ -4,6 +4,8 @@ https://marvelapp.com/project/4764296
 
 ## **VALIDACIÓN CON 5 USUARIOS**
 
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/validaciones.jpeg)
+
 ## DESCRIPCIÓN DE LOS INTERESADOS
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/1.png)
 
@@ -72,4 +74,7 @@ https://marvelapp.com/project/4764296
 * Visualizar una ventana donde pueda establecer las horas en las que quiero que se llene y se vacié el agua.
 * Se deberá mostrar una ventana de confirmación después de que el usuario establezca las horas.
 * Visualizar opción de cambiar el horario.
+
+# **MAPA**
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/mapa.png)
 
