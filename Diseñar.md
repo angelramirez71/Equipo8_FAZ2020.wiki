@@ -1,6 +1,7 @@
 
 ##  **PROTOTIPO**
-https://marvelapp.com/project/4764296
+
+https://marvelapp.com/project/4764296/screen/66964045
 
 ## **VALIDACIÓN CON 5 USUARIOS**
 
