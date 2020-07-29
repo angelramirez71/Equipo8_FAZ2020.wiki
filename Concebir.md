@@ -15,9 +15,9 @@ Usuarios de la hidroponia
 
 ### Personas interesadas en el sistema:
 
-Lorena Flórez (Docente media técnica)
-William Arevalo (Docente del politécnico)
-Politécnico Jaime Isaza Cadavid (Institución universitaria)
+* Lorena Flórez (Docente media técnica)
+* William Arevalo (Docente del politécnico)
+* Politécnico Jaime Isaza Cadavid (Institución universitaria)
 
 ### Entidades:
 
