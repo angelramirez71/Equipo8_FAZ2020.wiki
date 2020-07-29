@@ -15,17 +15,20 @@ https://marvelapp.com/project/4764296/screen/66964045
 * El usuario deberá ingresar su nombre de usuario.
 * El usuario deberá ingresar también su correo electrónico.
 * El sistema deberá validar los datos ingresados 
-  
+* El sistema después de verificar lo llevará a la pantalla "¿Qué planta deseas cultivar?"
+
 ##  SEGUNDA HISTORIA DE USUARIO
 * Como usuario
 * Quiero especificarle al sistema que tipo de planta voy a cultivar.
 * Para recibir indicaciones.
 
 ### Criterio de aceptación
-* Se deberá ingresar el tipo de planta que desea cultivar.
-* El sistema guardara la opción de la planta a cultivar 
+* Se deberá ingresar el tipo de planta que desea cultivar. 
 * Visualizar indicaciones de como plantarla.
 * Visualizar la lista de plantas.
+* El sistema verificará la opción elegida por el usuario 
+* El sistema guardará la opción elegida por el usuario 
+* El sistema lo llevará a la pantalla "Interactúa con tu cultivo"
 
 ##  TERCERA HISTORIA DE USUARIO
 * Como usuario
@@ -36,6 +39,8 @@ https://marvelapp.com/project/4764296/screen/66964045
 * Visualizar humedad del cultivo.
 * Visualizar botón detener/permitir paso del agua
 * Visualizar botón para verificar la estabilidad de la señal entre el dispositivo y el cultivo.
+* El sistema iniciará con el proceso de conexión al oprimir el botón "Conectar con mi cultivo"
+* El sistema llevará a cabo la orden de vaciar el agua cuando el usuario oprima el botón de encendido
 
 ##  CUARTA HISTORIA DE USUARIO
 * Como usuario
@@ -53,9 +58,10 @@ https://marvelapp.com/project/4764296/screen/66964045
 * Para no tener que preocuparme de hacerlo manualmente.
 
 ### Criterio de aceptación
-* Visualizar una ventana donde pueda establecer las horas en las que quiero que se llene y se vacié el agua.
+* Visualizar una pestaña donde pueda establecer las horas en las que quiero que se llene y se vacié el agua.
 * Se deberá mostrar una ventana de confirmación después de que el usuario establezca las horas.
-* Visualizar opción de cambiar el horario.
+* El sistema guardará la opción elegida por el usuario
+* El sistema vaciará o llenará los tubos acorde a las horas dadas por el usuario
 
 # **MAPA**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/mapa.png)
