@@ -9,7 +9,19 @@ En el departamento de Antioquia, en la ciudad de Medellín, se presenta una form
 
 ## **ANÁLISIS DE INTERESADOS**
 
+### Personas que usarán el sistema: 
 
+Usuarios de la hidroponia
+
+### Personas interesadas en el sistema:
+
+Lorena Flórez (Docente media técnica)
+William Arevalo (Docente del politécnico)
+Politécnico Jaime Isaza Cadavid (Institución universitaria)
+
+### Entidades:
+
+Hidroponia industrial (Empresa dedicada a la hidroponía)
 
 ## **VISIÓN**
 
