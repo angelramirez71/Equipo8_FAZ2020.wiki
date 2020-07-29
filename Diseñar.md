@@ -35,42 +35,42 @@ https://marvelapp.com/project/4764296/screen/66964045
 * El usuario deberá ingresar también su correo electrónico.
 * El sistema deberá validar los datos ingresados 
   
-###  Segunda historia de usuario
+##  SEGUNDA HISTORIA DE USUARIO
 * Como usuario
 * Quiero especificarle al sistema que tipo de planta voy a cultivar.
 * Para recibir indicaciones.
 
-# CRITERIO DE ACEPTACIÓN
+### Criterio de aceptación
 * Se deberá ingresar el tipo de planta que desea cultivar.
 * Visualizar indicaciones de como plantarla.
 * Visualizar la lista de plantas.
 
-###  Tercera historia de usuario
+##  TERCERA HISTORIA DE USUARIO
 * Como usuario
 * Quiero poder interactuar con mi cultivo desde el celular
 * Para no perder tiempo realizándolo manualmente.
 
-# CRITERIO DE ACEPTACIÓN
+### Criterio de aceptación
 * Visualizar humedad del cultivo.
 * Visualizar botón detener/permitir paso del agua
 * Visualizar botón para verificar la estabilidad de la señal entre el dispositivo y el cultivo.
 
-###  Cuarta historia de usuario
+##  CUARTA HISTORIA DE USUARIO
 * Como usuario
 * Quiero ver una lista de plantas que puedo plantar en mi cultivo
 * Para plantar distintos tipos de plantas.
 
-# CRITERIO DE ACEPTACIÓN
+### Criterio de aceptación
 * Visualizar diferentes opciones de plantas
 * Visualizar recomendaciones de que plantas puedo cultivar
 * Visualizar pasos a seguir para plantarla.
 
-### Quinta historia de usuario
+## QUINTA HISTORIA DE USUARIO
 * Como usuario
 * Quiero establecer horarios para detener/permitir el paso del agua
 * Para no tener que preocuparme de hacerlo manualmente.
 
-# CRITERIO DE ACEPTACIÓN
+### Criterio de aceptación
 * Visualizar una ventana donde pueda establecer las horas en las que quiero que se llene y se vacié el agua.
 * Se deberá mostrar una ventana de confirmación después de que el usuario establezca las horas.
 * Visualizar opción de cambiar el horario.
