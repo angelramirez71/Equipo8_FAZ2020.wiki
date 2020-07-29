@@ -3,10 +3,6 @@
 
 https://marvelapp.com/project/4764296/screen/66964045
 
-## **TABLERO DE VISIÓN DEL PRODUCTO**
-
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/vision.png)
-
 ## HISTORIAS DE USUARIO
 
 ##  PRIMERA HISTORIA DE USUARIO
