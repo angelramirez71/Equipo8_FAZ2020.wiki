@@ -13,7 +13,6 @@ https://marvelapp.com/project/4764296/screen/66964045
 ### Criterio de aceptación 
 * El usuario deberá ingresar una contraseña de mínimo 8 caracteres y máximo 16 caracteres.
 * El usuario deberá ingresar su nombre de usuario.
-* El usuario deberá ingresar también su correo electrónico.
 * El sistema deberá validar los datos ingresados 
 * El sistema después de verificar lo llevará a la pantalla "¿Qué planta deseas cultivar?"
 
