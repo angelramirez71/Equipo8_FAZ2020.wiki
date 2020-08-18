@@ -1,7 +1,7 @@
 
 ##  **PROTOTIPO**
 
-https://marvelapp.com/project/4764296/screen/66964045
+https://marvelapp.com/prototype/6je1be3/screen/71813289
 
 ## HISTORIAS DE USUARIO
 
