@@ -72,4 +72,4 @@ https://marvelapp.com/prototype/6je1be3/screen/66964045
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/v2.jpeg)
 
 # **FLUJO DE TAREAS**
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/ft.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/f2.png)
