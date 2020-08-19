@@ -68,6 +68,5 @@ https://marvelapp.com/prototype/6je1be3/screen/66964045
 # **CUADRO DE OBJETOS**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/mmmm.jpeg)
 
-
-# **CUADRO DE OBJETOS**
+# **VALIDACIÓN DE PROTOTIPO**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/v.jpeg)
