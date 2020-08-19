@@ -63,5 +63,5 @@ https://marvelapp.com/prototype/6je1be3/screen/66964045
 * El sistema vaciará o llenará los tubos acorde a las horas dadas por el usuario
 
 # **MAPA**
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/mapa.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/CUADRO.jpeg)
 
