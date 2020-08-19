@@ -65,3 +65,4 @@ https://marvelapp.com/prototype/6je1be3/screen/66964045
 # **MAPA**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/mapa.png)
 
+file:///C:/Users/USUARIO/Pictures/CUADRO.jpeg
