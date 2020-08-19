@@ -70,3 +70,6 @@ https://marvelapp.com/prototype/6je1be3/screen/66964045
 
 # **VALIDACIÓN DE PROTOTIPO**
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/v.jpeg)
+
+# **FLUJO DE TAREAS**
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/Flujo de tareas.png)
