@@ -5,7 +5,7 @@
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/diag.png)
 
 ## **DESCRIPCIÓN DEL PROBLEMA**
-En el departamento de Antioquia, en la ciudad de Medellín, se presenta una forma de cultivo totalmente innovadora, los “cultivos hidropónicos”. Los usuarios que emplean este método no pueden controlar su cultivo a distancia moderada.
+En el departamento de Antioquia, en la ciudad de Medellín, cada vez son más las personas con cultivos hidropónicos caseros. Estos usuarios no pueden controlar su cultivo a distancia moderada, por lo tanto recurren a trabajar manualmente en él.
 
 ## DESCRIPCIÓN DE LOS INTERESADOS
 
