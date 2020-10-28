@@ -1,6 +1,3 @@
-## Pitch
-
-https://youtu.be/d1VboES4dHM
 
 ## Modelo Entidad Relación
 
