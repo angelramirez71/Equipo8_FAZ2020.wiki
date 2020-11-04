@@ -9,6 +9,6 @@ https://youtu.be/mXHdrH_N-wg
 
 ## Inventario de servicios
 
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/Captura de pantalla (387).png)
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/Captura de pantalla (388).png)
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/Captura de pantalla (389).png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/inv1.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/inv2.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/inv3.png)
