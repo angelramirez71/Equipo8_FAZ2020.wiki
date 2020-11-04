@@ -1,7 +1,7 @@
 
 ## PITCH DEL PROYECTO
 
-https://youtu.be/d1VboES4dHM
+https://youtu.be/mXHdrH_N-wg
 
 ## Modelo Entidad Relación
 
