@@ -21,7 +21,7 @@ En el departamento de Antioquia, en la ciudad de Medellín, cada vez son más la
 
 ## **VISIÓN**
 
-Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo trabajando manualmente en sus cultivos, nuestra aplicación móvil Hydrocultum les permite controlar sus cultivos a una distancia moderada via wi-fi, lo cual les ahorra tiempo y trabajo.
+Es un servicio para personas con cultivos hidropónicos que emplean mucho tiempo trabajando manualmente en sus cultivos, nuestra aplicación móvil HydroCultum les permite controlar sus cultivos a una distancia moderada vía wi-fi, lo cual les ahorra tiempo y trabajo.
 
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/vision.png)
 
