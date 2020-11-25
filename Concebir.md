@@ -9,7 +9,7 @@ En el departamento de Antioquia, en la ciudad de Medellín, cada vez son más la
 
 ## DESCRIPCIÓN DE LOS INTERESADOS
 
-![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/1.png)
+![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master//1.png)
 
 ![](https://github.com/angelramirez71/Equipo8_FAZ2020/blob/master/2.png)
 
